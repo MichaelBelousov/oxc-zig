@@ -1,6 +1,7 @@
 [workspace]
 resolver = "2"
 members = ["crates/*"]
+exclude = ["crates/ast_explorer"]
 
 [workspace.dependencies]
 oxc_parser = "0.45"

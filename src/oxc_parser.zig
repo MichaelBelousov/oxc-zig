@@ -54,6 +54,11 @@ pub const Parser = struct {
         return self.result_ptr.program_ptr orelse unreachable;
     }
 
+    /// Get the parsed program as a wrapper with helper methods
+    pub fn programWrapper(self: Parser) oxc_ast.ProgramWrapper {
+        return oxc_ast.ProgramWrapper{ .ptr = self.program() };
+    }
+
     /// Get error message if parsing failed
     pub fn errorMessage(self: Parser, allocator: std.mem.Allocator) ![]const u8 {
         if (self.result_ptr.success) {
