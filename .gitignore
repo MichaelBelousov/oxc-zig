@@ -3,3 +3,7 @@
 zig-out
 
 # rust
+/target
+**/*.rs.bk
+*.pdb
+Cargo.lock

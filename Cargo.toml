@@ -1,0 +1,9 @@
+[workspace]
+resolver = "2"
+members = ["crates/*"]
+
+[workspace.dependencies]
+oxc_parser = "0.45"
+oxc_ast = "0.45"
+oxc_span = "0.45"
+oxc_allocator = "0.45"
