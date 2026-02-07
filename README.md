@@ -1,5 +1,10 @@
 # oxc Zig bindings
 
+> [!WARNING]
+> AI generated and not prepared for any real usage.
+> for my case probably will just write something larger in rust
+> that consumes oxc
+
 zig 0.15.2 bindings for parts of oxc,
 the JavaScript oxidation compiler project.
 
